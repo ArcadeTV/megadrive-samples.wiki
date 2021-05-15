@@ -4,7 +4,7 @@ Good to see you here! This means there is still interest in coding for the Mega 
 
 If you are totally lost on your way to learn how to code for the Mega Drive I'd like to give you some directions how and where to start:
 
-* Make yourself familiar with binary and hexadecimal representations of number
+* Make yourself familiar with binary and hexadecimal representations of numbers
   * Yes, it's kinda boring for a start, but you can't continue if you don't.
 * Learn some assembly for the Motorola 68000 CPU.
   * I highly recommend [Markey Jester's Tutorial](http://mrjester.hapisan.com/04_MC68/)
