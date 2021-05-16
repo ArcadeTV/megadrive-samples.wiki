@@ -3,7 +3,7 @@
 Good to see you here! This means there is still interest in coding for the Mega Drive.
 
 Here's a youTube playlist with all the examples that are in this repo:
-https://youtube.com/playlist?list=PL8ULh0Ht2ZWK0Kal4OKE8ITkuLgdKOwS5
+[youTube](https://youtube.com/playlist?list=PL8ULh0Ht2ZWK0Kal4OKE8ITkuLgdKOwS5)
 
 If you are totally lost on your way to learn how to code for the Mega Drive I'd like to give you some directions how and where to start:
 
