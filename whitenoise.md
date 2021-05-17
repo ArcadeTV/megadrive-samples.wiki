@@ -1,0 +1,1 @@
+In this example I want to show how to create a very natural VHS-style white noise effect.
