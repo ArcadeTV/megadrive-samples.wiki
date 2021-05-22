@@ -1,6 +1,6 @@
 ![Screenshot](https://github.com/ArcadeTV/megadrive-samples/blob/master/segaconsoles/IMAGES/screenshot.png?raw=true)
 
-Pixel art by [BLUEamnesiac](https://www.deviantart.com/blueamnesiac/gallery?q=genesis)
+Pixel art Sega consoles by [BLUEamnesiac](https://www.deviantart.com/blueamnesiac/gallery?q=genesis)
 
 ---
 
