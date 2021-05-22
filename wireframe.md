@@ -12,7 +12,7 @@ _To save even more space I could have devided the gfx into rectangles and diagon
 
 To create tiledata and a consistant palette across all 16 images I stitched them into one single source image before using ImaGenesis4000 to create optimized tiledata, a tilemap and a palette. See the source image [here](https://github.com/ArcadeTV/megadrive-samples/blob/master/wireframe/IMAGES/wireframe.png?raw=true). 
 
-Since the source gfx are 20 tiles wide and 14 tiles high (half of a 320x244 px screen) I used a HexEditor (HxD) to save 16 chucks of 280 words (16 frames in the animation, 20x14 tiles equal 280) and added the remaining flipped entries by setting the corresponding bits in the values:
+Since the source gfx are 20 tiles wide and 14 tiles high (half of a 320x244 px screen) I used a HexEditor (HxD) to save 16 chucks of 280 words (16 frames in the animation, 20x14 tiles equal 280) and added the remaining flipped entries by (setting the corresponding bits)[https://segaretro.org/Plane_mappings] in the values:
 
 * horz.Flip: MapEntry OR 0x800
 * vert.Flip: MapEntry OR 0x1000
