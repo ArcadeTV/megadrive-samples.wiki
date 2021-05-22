@@ -1,5 +1,7 @@
 ![Screenshot](https://github.com/ArcadeTV/megadrive-samples/blob/master/segaconsoles/IMAGES/screenshot.png?raw=true)
 
+Pixel art by [BLUEamnesiac](https://www.deviantart.com/blueamnesiac/gallery?q=genesis)
+
 ---
 
 In this example I show how to use a **big** plane map (64x64 tiles) and how to set vdp registers so that plane B's map will not interfer with hscroll memory in vram. The background is moved by a set of data that is generated from a sine easing function which moves plane B's HSCROLL and VSCROLL with an offset of 90 degrees so the movement is circular.
